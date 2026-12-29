@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-const CHARITIES = ["REDM", "Saltire Foundation", "Accelerator School Houston"];
+const CHARITIES = ["REDM", "Saltire Foundation", "Accelerator School Houston", "Katy Christian Ministries"];
 const EMAIL = "westsideburns@gmail.com";
 
 const reveal = {

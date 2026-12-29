@@ -11,7 +11,7 @@ const MILESTONES = [
   { year: "$200K+", label: "Given to charity to date" },
 ];
 
-const CHARITIES = ["REDM", "Saltire Foundation", "Accelerator School Houston"];
+const CHARITIES = ["REDM", "Saltire Foundation", "Accelerator School Houston", "Katy Christian Ministries"];
 
 const reveal = {
   hidden: { opacity: 0, y: 24 },
